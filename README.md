@@ -7,7 +7,7 @@ Tema oscuro para [Omarchy](https://omarchy.org): azul noche, rosa sakura y crema
 ## Instalar
 
 ```bash
-omarchy theme install https://github.com/<usuario>/omarchy-sakura-city-pop-90s-theme
+omarchy theme install https://github.com/michaelbeddev/omarchy-sakura-city-pop-90s-theme
 ```
 
 ## Paleta
