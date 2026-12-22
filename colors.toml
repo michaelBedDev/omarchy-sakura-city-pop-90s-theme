@@ -6,6 +6,8 @@ muted = "#4c5175"
 
 splash_accent = "#f49ac1"
 splash_foreground = "#f1e6d4"
+splash_background = "#10111c"
+splash_error = "#ec5a6e"
 
 background = "#1b1d2e"
 dark_background = "#161827"
